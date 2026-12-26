@@ -4,39 +4,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Vaibhav Gotpagar | Portfolio</title>
+
+    <meta name="description" content="Vaibhav Gotpagar - MCA Student, Software Developer and Aspiring Data Analyst from Pune, Maharashtra.">
+
     <link rel="stylesheet" href="style.css">
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
 
+<!-- HEADER -->
 <header class="header">
     <nav class="nav container">
-        <a href="#" class="logo">V<span>.</span></a>
+
+        <a href="#home" class="logo">Vaibhav<span>.</span></a>
+
         <ul class="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Resume</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
-        <a href="#contact" class="nav-cta">Let's Talk <i class="fas fa-arrow-right"></i></a>
-        <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+
+        <a href="#contact" class="nav-cta">
+            Let's Talk <i class="fas fa-arrow-right"></i>
+        </a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+
     </nav>
 </header>
 
 <main>
+
+<!-- HERO SECTION -->
 <section class="hero container" id="home">
 
     <div class="hero-copy">
+
         <div class="eyebrow">
             <span class="status-dot"></span>
             AVAILABLE FOR OPPORTUNITIES
         </div>
 
         <p class="hello">Hello, I'm</p>
+
         <h1>Vaibhav <span>Gotpagar</span></h1>
 
         <p class="role-line">
@@ -51,203 +72,557 @@
         </p>
 
         <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">View My Work <i class="fas fa-arrow-right"></i></a>
-            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+
+            <a href="#projects" class="btn btn-primary">
+                View My Work <i class="fas fa-arrow-right"></i>
+            </a>
+
+            <a href="#contact" class="btn btn-secondary">
+                Contact Me
+            </a>
+
         </div>
 
         <div class="social-links">
-            <a href="https://github.com/vaibhogotpagar" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://linkedin.com/in/vaibhav-gotpagar-021574370" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="mailto:vaibhavgotpagar2003@gmail.com"><i class="fas fa-envelope"></i></a>
+
+            <a href="https://github.com/vaibhavgotpagar"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/vaibhav-gotpagar-021574370/"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="mailto:vaibhavgotpagar2003@gmail.com"
+               aria-label="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+
         </div>
+
     </div>
 
     <div class="hero-visual">
+
         <div class="photo-frame">
-            <img src="assets/profile.jpg" alt="Vaibhav Gotpagar"
+
+            <img src="assets/profile.jpg"
+                 alt="Vaibhav Gotpagar"
                  onerror="this.style.display='none';document.getElementById('photo-fallback').style.display='grid';">
+
             <div class="photo-fallback" id="photo-fallback">
                 <i class="fas fa-user"></i>
                 <span>Vaibhav Gotpagar</span>
             </div>
+
         </div>
+
         <div class="orbit orbit-one"></div>
         <div class="orbit orbit-two"></div>
-        <div class="floating-card card-code"><i class="fas fa-code"></i> Developer</div>
-        <div class="floating-card card-tech"><i class="fas fa-laptop-code"></i> Technology</div>
+
+        <div class="floating-card card-code">
+            <i class="fas fa-code"></i> Developer
+        </div>
+
+        <div class="floating-card card-tech">
+            <i class="fas fa-laptop-code"></i> Technology
+        </div>
+
     </div>
 
 </section>
 
+
+<!-- ABOUT SECTION -->
 <section class="section container" id="about">
+
     <div class="section-heading">
+
         <p class="section-kicker">GET TO KNOW ME</p>
+
         <h2>About <span>Me</span></h2>
+
         <p>A little introduction about myself.</p>
+
     </div>
 
     <div class="about-grid">
+
         <div class="glass-card about-card">
-            <div class="about-icon"><i class="fas fa-user-graduate"></i></div>
+
+            <div class="about-icon">
+                <i class="fas fa-user-graduate"></i>
+            </div>
+
             <h3>Who I Am</h3>
+
             <p>
                 I am Vaibhav Gotpagar, a Computer Science graduate
                 currently pursuing MCA in Pune. I am interested in
                 software development, databases and modern technology.
             </p>
+
             <p>
                 My goal is to grow as a technology professional and
                 contribute to meaningful projects.
             </p>
+
         </div>
 
         <div class="about-facts">
+
             <div class="glass-card fact-card">
                 <div class="fact-number">01</div>
-                <div><h3>Education</h3><p>MCA - Pursuing</p><small>Dnyansagar Institute, Pune</small></div>
+                <div>
+                    <h3>Education</h3>
+                    <p>MCA - Pursuing</p>
+                    <small>Dnyansagar Institute, Pune</small>
+                </div>
             </div>
+
             <div class="glass-card fact-card">
                 <div class="fact-number">02</div>
-                <div><h3>Graduation</h3><p>B.Sc. Computer Science</p><small>SGM College, Karad</small></div>
+                <div>
+                    <h3>Graduation</h3>
+                    <p>B.Sc. Computer Science</p>
+                    <small>SGM College, Karad</small>
+                </div>
             </div>
+
             <div class="glass-card fact-card">
                 <div class="fact-number">03</div>
-                <div><h3>Location</h3><p>Pune, Maharashtra</p><small>India</small></div>
+                <div>
+                    <h3>Location</h3>
+                    <p>Pune, Maharashtra</p>
+                    <small>India</small>
+                </div>
             </div>
+
         </div>
+
     </div>
+
 </section>
 
+
+<!-- SKILLS SECTION -->
 <section class="section container" id="skills">
+
     <div class="section-heading">
+
         <p class="section-kicker">WHAT I WORK WITH</p>
+
         <h2>My <span>Skills</span></h2>
+
         <p>Technologies and tools I have learned.</p>
+
     </div>
 
     <div class="skills-grid">
-        <div class="glass-card skill-card"><i class="fab fa-java"></i><h3>Java</h3><p>Programming</p></div>
-        <div class="glass-card skill-card"><i class="fab fa-python"></i><h3>Python</h3><p>Programming</p></div>
-        <div class="glass-card skill-card"><i class="fas fa-database"></i><h3>SQL</h3><p>Database</p></div>
-        <div class="glass-card skill-card"><i class="fas fa-chart-bar"></i><h3>Power BI</h3><p>Data Analytics</p></div>
-        <div class="glass-card skill-card"><i class="fab fa-html5"></i><h3>HTML</h3><p>Web Development</p></div>
-        <div class="glass-card skill-card"><i class="fab fa-css3-alt"></i><h3>CSS</h3><p>Web Design</p></div>
-        <div class="glass-card skill-card"><i class="fab fa-js"></i><h3>JavaScript</h3><p>Web Development</p></div>
-        <div class="glass-card skill-card"><i class="fas fa-brain"></i><h3>AI / ML</h3><p>Fundamentals</p></div>
+
+        <div class="glass-card skill-card">
+            <i class="fab fa-java"></i>
+            <h3>Java</h3>
+            <p>Programming</p>
+        </div>
+
+        <div class="glass-card skill-card">
+            <i class="fab fa-python"></i>
+            <h3>Python</h3>
+            <p>Programming</p>
+        </div>
+
+        <div class="glass-card skill-card">
+            <i class="fas fa-database"></i>
+            <h3>SQL</h3>
+            <p>Database</p>
+        </div>
+
+        <div class="glass-card skill-card">
+            <i class="fas fa-chart-bar"></i>
+            <h3>Power BI</h3>
+            <p>Data Analytics</p>
+        </div>
+
+        <div class="glass-card skill-card">
+            <i class="fab fa-html5"></i>
+            <h3>HTML</h3>
+            <p>Web Development</p>
+        </div>
+
+        <div class="glass-card skill-card">
+            <i class="fab fa-css3-alt"></i>
+            <h3>CSS</h3>
+            <p>Web Design</p>
+        </div>
+
+        <div class="glass-card skill-card">
+            <i class="fab fa-js"></i>
+            <h3>JavaScript</h3>
+            <p>Web Development</p>
+        </div>
+
+        <div class="glass-card skill-card">
+            <i class="fas fa-brain"></i>
+            <h3>AI / ML</h3>
+            <p>Fundamentals</p>
+        </div>
+
     </div>
+
 </section>
 
+
+<!-- PROJECTS SECTION -->
 <section class="section container" id="projects">
+
     <div class="section-heading">
+
         <p class="section-kicker">MY RECENT WORK</p>
+
         <h2>Featured <span>Projects</span></h2>
+
         <p>Some projects I have worked on.</p>
+
     </div>
 
     <div class="projects-grid">
+
+        <!-- DAILY EXPENSE TRACKER -->
         <div class="glass-card project-card">
-            <div class="project-art art-expense"><i class="fas fa-wallet"></i><span>Expense Tracker</span></div>
+
+            <div class="project-art art-expense">
+                <i class="fas fa-wallet"></i>
+                <span>Expense Tracker</span>
+            </div>
+
             <div class="project-content">
+
                 <h3>Daily Expense Tracker</h3>
-                <p>A web application to manage expenses, budgets and financial reports.</p>
-                <div class="tags"><span>Python</span><span>Flask</span><span>SQLite</span></div>
-                <a class="project-link" href="https://github.com/vaibhogotpagar/Daily-Expense-Tracker" target="_blank">View Project <i class="fas fa-arrow-right"></i></a>
+
+                <p>
+                    A web application to manage expenses, budgets
+                    and financial reports.
+                </p>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>SQLite</span>
+                </div>
+
+                <a class="project-link"
+                   href="https://github.com/vaibhgotpagar/Daily-Expense-Tracker"
+                   target="_blank" rel="noopener noreferrer">
+
+                    <a href="https://daily-expense-tracker-k1h5.onrender.com/" target="_blank">
+    Live Website <i class="fas fa-arrow-right"></i>
+<a href="https://daily-expense-tracker-k1h5.onrender.com/" target="_blank">
+    Live Website <i class="fas fa-arrow-right"></i>
+</a>
+
+<a href="https://github.com/vaibhgotpagar/Daily-Expense-Tracker" target="_blank">
+    GitHub Code <i class="fas fa-arrow-right"></i>
+</a>
+
+                </a>
+
             </div>
+
         </div>
 
+
+        <!-- RENTIGO -->
         <div class="glass-card project-card">
-            <div class="project-art art-rentigo"><i class="fas fa-car"></i><span>Rentigo</span></div>
+
+            <div class="project-art art-rentigo">
+                <i class="fas fa-car"></i>
+                <span>Rentigo</span>
+            </div>
+
             <div class="project-content">
+
                 <h3>Rentigo</h3>
-                <p>A vehicle rental platform concept connecting vehicle owners and renters.</p>
-                <div class="tags"><span>Web Development</span><span>Database</span></div>
-                <span class="project-note">Under Development</span>
+
+                <p>
+                    A vehicle rental platform concept connecting
+                    vehicle owners and renters.
+                </p>
+
+                <div class="tags">
+                    <span>Web Development</span>
+                    <span>Database</span>
+                </div>
+
+                <span class="project-note">
+                    Under Development
+                </span>
+
             </div>
+
         </div>
 
+
+        <!-- HEALTH INSURANCE -->
         <div class="glass-card project-card">
-            <div class="project-art art-health"><i class="fas fa-heart-pulse"></i><span>Health Insurance</span></div>
+
+            <div class="project-art art-health">
+                <i class="fas fa-heart-pulse"></i>
+                <span>Health Insurance</span>
+            </div>
+
             <div class="project-content">
+
                 <h3>Health Insurance Management</h3>
-                <p>A project focused on managing health insurance information.</p>
-                <div class="tags"><span>C#</span><span>.NET</span></div>
+
+                <p>
+                    A project focused on managing health insurance
+                    information.
+                </p>
+
+                <div class="tags">
+                    <span>C#</span>
+                    <span>.NET</span>
+                </div>
+
             </div>
+
         </div>
+
+
+        <!-- PIZZA BRO -->
+        <div class="glass-card project-card">
+
+            <div class="project-art art-pizza">
+                <i class="fas fa-pizza-slice"></i>
+                <span>Pizza Bro</span>
+            </div>
+
+            <div class="project-content">
+
+                <h3>Pizza Bro Website</h3>
+
+                <p>
+                    A premium website for a pure vegetarian pizza
+                    business in Pune, featuring menu and online
+                    ordering information.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a class="project-link"
+                   href="https://vaibhavgotpagar.github.io/pizza-bro-website/"
+                   target="_blank" rel="noopener noreferrer">
+
+                    Live Website <i class="fas fa-arrow-right"></i>
+
+                </a>
+
+                <a class="project-link"
+                   href="https://github.com/vaibhavgotpagar/pizza-bro-website"
+                   target="_blank" rel="noopener noreferrer">
+
+                    GitHub Code <i class="fas fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
     </div>
+
 </section>
 
-<section class="section container" id="contact">
-    <div class="glass-card contact-panel">
-        <div class="contact-copy">
-            <p class="section-kicker">GET IN TOUCH</p>
-            <h2>Let's Build Something <span>Great.</span></h2>
-            <p>Have an opportunity or a project in mind? Feel free to contact me.</p>
-            <a class="contact-email" href="mailto:vaibhavgotpagar2003@gmail.com">
-                <i class="fas fa-envelope"></i> vaibhavgotpagar2003@gmail.com
+
+<!-- RESUME SECTION -->
+<section class="section container" id="resume">
+
+    <div class="section-heading">
+
+        <p class="section-kicker">MY RESUME</p>
+
+        <h2>My <span>Resumes</span></h2>
+
+        <p>Choose your preferred resume.</p>
+
+    </div>
+
+    <div class="resume-cards">
+
+        <div class="resume-card">
+
+            <h3>
+                <i class="fas fa-chart-line"></i>
+                Data Analyst Resume
+            </h3>
+
+            <p>SQL | Python | Excel | Data Analytics</p>
+
+            <a href="assets/Vaibhav-Data-Analyst-Resume.pdf" download>
+                <i class="fas fa-download"></i>
+                Download Resume
             </a>
-            <div class="social-links contact-social">
-                <a href="https://github.com/vaibhogotpagar" target="_blank"><i class="fab fa-github"></i></a>
-                <a href="https://linkedin.com/in/vaibhav-gotpagar-021574370" target="_blank"><i class="fab fa-linkedin"></i></a>
-            </div>
+
         </div>
 
-        <form class="contact-form" id="contact-form">
-            <label>Your Name</label>
-            <input type="text" id="name" placeholder="Enter your name" required>
-            <label>Your Email</label>
-            <input type="email" id="email" placeholder="Enter your email" required>
-            <label>Message</label>
-            <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
-            <button type="submit" class="btn btn-primary form-btn">Send Message <i class="fas fa-paper-plane"></i></button>
-            <p class="form-note">Your email app will open to send the message.</p>
-        </form>
+        <div class="resume-card">
+
+            <h3>
+                <i class="fas fa-code"></i>
+                Software Developer Resume
+            </h3>
+
+            <p>Java | Python | Web Development</p>
+
+            <a href="assets/Vaibhav-Developer-Resume.pdf" download>
+                <i class="fas fa-download"></i>
+                Download Resume
+            </a>
+
+        </div>
+
     </div>
+
 </section>
+
+
+<!-- CONTACT SECTION -->
+<section class="section container" id="contact">
+
+    <div class="glass-card contact-panel">
+
+        <div class="contact-copy">
+
+            <p class="section-kicker">GET IN TOUCH</p>
+
+            <h2>Let's Build Something <span>Great.</span></h2>
+
+            <p>
+                Have an opportunity or a project in mind?
+                Feel free to contact me.
+            </p>
+
+            <a class="contact-email"
+               href="mailto:vaibhavgotpagar2003@gmail.com">
+
+                <i class="fas fa-envelope"></i>
+                vaibhavgotpagar2003@gmail.com
+
+            </a>
+
+            <div class="social-links contact-social">
+
+                <a href="https://github.com/vaibhavgotpagar"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/vaibhav-gotpagar-021574370/"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+        <form class="contact-form" id="contact-form">
+
+            <label for="name">Your Name</label>
+
+            <input type="text"
+                   id="name"
+                   placeholder="Enter your name"
+                   required>
+
+            <label for="email">Your Email</label>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <label for="message">Message</label>
+
+            <textarea id="message"
+                      rows="4"
+                      placeholder="Write your message..."
+                      required></textarea>
+
+            <button type="submit" class="btn btn-primary form-btn">
+
+                Send Message <i class="fas fa-paper-plane"></i>
+
+            </button>
+
+            <p class="form-note">
+                Your email app will open to send the message.
+            </p>
+
+        </form>
+
+    </div>
+
+</section>
+
 </main>
 
+
+<!-- FOOTER -->
 <footer class="footer">
+
     <div class="container footer-inner">
-        <a href="#" class="logo">V<span>.</span></a>
+
+        <a href="#home" class="logo">
+            Vaibhav<span>.</span>
+        </a>
+
         <p>© 2026 Vaibhav Gotpagar. All Rights Reserved.</p>
+
     </div>
+
 </footer>
 
+
+<!-- JAVASCRIPT -->
 <script src="script.js"></script>
+
 <script>
+
 document.getElementById('contact-form').addEventListener('submit', function(e) {
+
     e.preventDefault();
+
     const name = document.getElementById('name').value;
     const email = document.getElementById('email').value;
     const message = document.getElementById('message').value;
+
     const subject = encodeURIComponent('Portfolio Contact from ' + name);
-    const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
-    window.location.href = 'mailto:vaibhavgotpagar2003@gmail.com?subject=' + subject + '&body=' + body;
+
+    const body = encodeURIComponent(
+        'Name: ' + name +
+        '\nEmail: ' + email +
+        '\n\n' + message
+    );
+
+    window.location.href =
+        'mailto:vaibhavgotpagar2003@gmail.com?subject=' +
+        subject + '&body=' + body;
+
 });
+
 </script>
 
-<!-- MY RESUMES SECTION -->
-<section id="resume" class="section">
-    <div class="container">
-        <h2>My Resumes</h2>
-        <p>Choose your preferred resume.</p>
-
-        <div class="resume-cards">
-            <div class="resume-card">
-                <h3>Data Analyst Resume</h3>
-                <p>SQL | Python | Excel | Data Analytics</p>
-                <a href="assets/Vaibhav-Data-Analyst-Resume.pdf" download>
-                    Download Resume
-                </a>
-            </div>
-
-            <div class="resume-card">
-                <h3>Software Developer Resume</h3>
-                <p>Java | Python | Web Development</p>
-                <a href="assets/Vaibhav-Developer-Resume.pdf" download>
-                    Download Resume
-                </a>
-            </div>
-        </div>
-    </div>
-</section></body>
+</body>
 </html>
