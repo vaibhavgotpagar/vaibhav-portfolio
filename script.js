@@ -23,10 +23,17 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
   }
-
+  
   // ANIMATED ROLE TEXT
-  const roles = ["Developer", "Programmer", "Tech Enthusiast"];
-  const roleElement = document.getElementById("typedRole");
+  const roles = [
+    "Software Developer",
+    "Data Analyst",
+    "MCA Student",
+    "Programmer",
+    "Tech Enthusiast"
+  ];
+
+  const roleElement = document.getElementById("role");
 
   if (roleElement) {
     let roleIndex = 0;
@@ -40,42 +47,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (!deleting && charIndex < current.length) {
         charIndex++;
-        setTimeout(typeRole, 105);
+        setTimeout(typeRole, 100);
       } else if (!deleting) {
         deleting = true;
-        setTimeout(typeRole, 1200);
+        setTimeout(typeRole, 1500);
       } else if (charIndex > 0) {
         charIndex--;
-        setTimeout(typeRole, 55);
+        setTimeout(typeRole, 50);
       } else {
         deleting = false;
         roleIndex = (roleIndex + 1) % roles.length;
-        setTimeout(typeRole, 300);
+        setTimeout(typeRole, 400);
       }
     }
 
     typeRole();
   }
 
-  // SCROLL REVEAL
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-
-    document.querySelectorAll(".reveal").forEach(element => {
-      observer.observe(element);
-    });
-  } else {
-    document.querySelectorAll(".reveal").forEach(element => {
-      element.classList.add("visible");
-    });
-  }
 
   // BACK TO TOP
   const backTop = document.getElementById("backTop");
