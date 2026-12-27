@@ -62,14 +62,24 @@ a {
 }
 
 .logo {
-    font: 700 27px var(--display);
+    display: flex;
+    flex-direction: column;
+    font: 700 24px var(--display);
     color: white;
+    line-height: 1.2;
+    text-decoration: none;
 }
 
 .logo span {
     color: var(--blue);
 }
 
+.logo small {
+    font: 500 10px var(--body);
+    color: #aab4c8;
+    letter-spacing: 0.5px;
+    margin-top: 4px;
+}
 .nav-links {
     display: flex;
     align-items: center;
