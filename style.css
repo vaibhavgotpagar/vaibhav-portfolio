@@ -763,28 +763,62 @@ a {
 }
 
 .form-note {
+.form-note {
     color: var(--muted);
     font-size: 10px;
 }
 
 /* FOOTER */
+.footer-inner {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+
+/* FOOTER */
 
 .footer {
     border-top: 1px solid var(--line);
-    padding: 25px 0;
+    padding: 30px 0;
+    background: rgba(8, 11, 20, 0.95);
 }
 
 .footer-inner {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
+    gap: 25px;
 }
 
-.footer-inner p {
+.footer-brand .logo {
+    font-size: 23px;
+    display: inline-block;
+}
+
+.footer-tagline {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 7px;
+    letter-spacing: 0.3px;
+}
+
+.footer-inner > p {
     color: var(--muted);
     font-size: 12px;
+    text-align: right;
 }
+
+@media (max-width: 700px) {
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-inner > p {
+        text-align: center;
+    }
+}
+
 
 /* RESPONSIVE */
 
