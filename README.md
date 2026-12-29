@@ -10,7 +10,7 @@
 
 ## 🌐 My Portfolio
 
-🚀 **Live Website:** [Vaibhav Gotpagar – Portfolio](https://vaibhagotpagar.github.io/vaibhav-portfolio/)
+🚀 **Live Website:** [Vaibhav Gotpagar – Portfolio](https://vaibhavgotpagar.github.io/vaibhav-portfolio/)
 
 A modern, responsive and professional personal portfolio website showcasing my skills, projects, education and professional journey.
 
@@ -54,7 +54,7 @@ A modern and responsive website for a pure vegetarian pizza brand.
 
 **Technologies:** HTML, CSS, JavaScript
 
-[Live Website](https://vaibhagotpagar.github.io/pizza-bro-website/)
+[Live Website](https://vaibhavgotpagar.github.io/pizza-bro-website/)
 
 [GitHub Repository](https://github.com/vaibhagotpagar/pizza-bro-website)
 
@@ -84,3 +84,4 @@ Sadguru Gadage Maharaj College, Karad
 ⭐ Thank you for visiting my portfolio!
 
 **Building Digital Experiences | Software Developer**
+
