@@ -56,7 +56,7 @@ A modern and responsive website for a pure vegetarian pizza brand.
 
 [Live Website](https://vaibhavgotpagar.github.io/pizza-bro-website/)
 
-[GitHub Repository](https://github.com/vaibhagotpagar/pizza-bro-website)
+[GitHub Repository](https://github.com/vaibhavgotpagar/pizza-bro-website)
 
 ## 🎓 Education
 
@@ -76,7 +76,7 @@ Sadguru Gadage Maharaj College, Karad
 ## 📫 Connect With Me
 
 - LinkedIn: [Vaibhav Gotpagar](https://www.linkedin.com/in/vaibhav-gotpagar-021574370)
-- GitHub: [vaibhagotpagar](https://github.com/vaibhagotpagar)
+- GitHub: [vaibhavgotpagar](https://github.com/vaibhavgotpagar)
 - Email: vaibhagotpagar2003@gmail.com
 
 ---
@@ -84,4 +84,6 @@ Sadguru Gadage Maharaj College, Karad
 ⭐ Thank you for visiting my portfolio!
 
 **Building Digital Experiences | Software Developer**
+
+
 
